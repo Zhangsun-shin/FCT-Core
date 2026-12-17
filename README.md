@@ -39,3 +39,19 @@ In particular, this repository is intended to provide the architecture and core 
 The purpose of this release is to provide the research community with sufficient information to understand the proposed architecture and facilitate independent implementation, reproduction, and further research based on the FCT framework.
 
 The release scope may be expanded in the future, subject to ongoing discussions and approval from the industrial partner.
+
+## Data
+
+Two releases are provided below. The open subset is meant as a reference for the annotation protocol, so that training and experiments can be reproduced more closely. The complete dataset is still under discussion with our industrial partner because of copyright, and may later be made publicly available on a paid basis.
+
+### Open data
+
+This subset shows how the data were annotated. It can be used as a reference when reproducing the labeling used for training and experiments.
+
+[Open data](https://kanagawa-u.ent.box.com/s/gaflk9k0jdvnprvu05gwiirfvmwwwe7v)
+
+### All data
+
+Release of the complete dataset is currently under discussion with our industrial partner because of copyright. It may be made publicly available in the future on a paid basis.
+
+[All data](https://kanagawa-u.ent.box.com/s/v8zn15o80e0u4s4yr0k0pajvptsvfdaz)
